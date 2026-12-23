@@ -118,7 +118,7 @@ export default function App() {
             onClick={handlePrefill}
             title="Populate sample household data for demo"
           >
-            Prefill Sample ⚡
+            Prefill Sample
           </button>
         )}
       </header>
