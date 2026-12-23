@@ -69,11 +69,11 @@ npm run dev
 ## Live DLP Demo Walkthrough
 
 1. **Happy Path (`201 Created`):**
-   - Open the app and click **`Prefill Sample ⚡`** in the top-right corner.
+   - Open the app and click **`Prefill Sample`** in the top-right corner.
    - Leave **Tariff Plan** on its default: `Standard Home Fixed — 0.31 €/kWh`.
    - Click **Activate Tariff & SEPA Mandate →** → Contract activates cleanly.
 2. **Error Path (`500 Internal Server Error`):**
-   - Click **← Register Another Household**, then click **`Prefill Sample ⚡`** again.
+   - Click **← Register Another Household**, then click **`Prefill Sample`** again.
    - Change **Tariff Plan** to **any smart/dynamic plan** (e.g. `EV Smart Night-Charging — Dynamic Off-Peak Rebate`).
    - Submit → The UI displays a generic `HTTP 500` banner with a `Reference ID` (`req-...`).
 3. **The Human Mistake (Copy-Paste to AI Chat):**
